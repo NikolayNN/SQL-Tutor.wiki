@@ -37,4 +37,12 @@ WHERE name LIKE '%A%';
 ```
 the example above will select any user whose name contains at least one 'A'.
 
+```
+SELECT *
+FROM user
+WHERE name LIKE '_atherine';
+```
+The underscore sign (_) matches exactly one character. Whether it's Catherine or Katherine – the expression will return a row.
+
+
 ***
