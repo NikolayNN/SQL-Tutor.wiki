@@ -22,3 +22,12 @@ WHERE age NOT BETWEEN 20 AND 30;
 
 ***
 
+* LIKE operator
+if we don't know precisely what letters we're looking for? With text values, you can always use the **LIKE** operator instead of the equality sign.
+
+```
+SELECT * FROM user
+ WHERE name LIKE 'A%';
+```
+**LIKE** allows for the use of the percentage sign **(%)**. The percentage sign applied in the example matches any number (zero or more) of unknown characters.
+
