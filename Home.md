@@ -13,3 +13,12 @@ WHERE age BETWEEN 13 AND 70;
 
 ***
 
+* NOT BETWEEN
+
+```
+SELECT * FROM user
+WHERE age NOT BETWEEN 20 AND 30;
+```
+
+***
+
