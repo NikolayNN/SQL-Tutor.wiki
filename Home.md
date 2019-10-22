@@ -31,4 +31,10 @@ SELECT * FROM user
 ```
 **LIKE** allows for the use of the percentage sign **(%)**. The percentage sign applied in the example matches any number (zero or more) of unknown characters.
 
+```
+SELECT * FROM user
+WHERE name LIKE '%A%';
+```
+the example above will select any user whose name contains at least one 'A'.
+
 ***
