@@ -1,5 +1,6 @@
-SQL BASIC
+# SQL BASIC
 
+## BETWEEN
 * this query the same
 ```
 SELECT * FROM user
@@ -22,8 +23,8 @@ WHERE age NOT BETWEEN 20 AND 30;
 
 ***
 
-* LIKE operator
-if we don't know precisely what letters we're looking for? With text values, you can always use the **LIKE** operator instead of the equality sign.
+## LIKE 
+* if we don't know precisely what letters we're looking for? With text values, you can always use the **LIKE** operator instead of the equality sign.
 
 ```
 SELECT * FROM user
