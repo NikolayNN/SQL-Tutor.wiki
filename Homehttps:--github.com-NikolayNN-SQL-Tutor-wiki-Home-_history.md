@@ -51,3 +51,8 @@ The underscore sign (_) matches exactly one character. Whether it's Catherine or
 select * from car where price IS not null 
 ```
 ***
+## IS NULL
+```
+SELECT id FROM user WHERE middle_name IS NULL;
+```
+***
