@@ -44,5 +44,9 @@ WHERE name LIKE '_atherine';
 ```
 The underscore sign (_) matches exactly one character. Whether it's Catherine or Katherine – the expression will return a row.
 
-
+***
+## IS NOT NULL
+```
+select * from car where price IS not null 
+```
 ***
