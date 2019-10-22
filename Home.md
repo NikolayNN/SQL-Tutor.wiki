@@ -31,3 +31,4 @@ SELECT * FROM user
 ```
 **LIKE** allows for the use of the percentage sign **(%)**. The percentage sign applied in the example matches any number (zero or more) of unknown characters.
 
+***
