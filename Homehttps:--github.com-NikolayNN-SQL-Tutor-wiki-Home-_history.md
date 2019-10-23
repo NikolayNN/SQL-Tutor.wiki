@@ -56,3 +56,17 @@ select * from car where price IS not null
 SELECT id FROM user WHERE middle_name IS NULL;
 ```
 ***
+
+## AS
+rename result column
+```
+SELECT
+  person.id AS person_id,
+  car.id AS car_id
+FROM person
+JOIN car
+  ON person.id = car.owner_id;
+
+```
+
+***
